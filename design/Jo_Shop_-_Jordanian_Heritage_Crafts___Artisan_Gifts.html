@@ -1,0 +1,884 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-variant": "#e5e2dc", "error-container": "#ffdad6", "primary-fixed": "#ffd9e2", "kafd-royal-navy": "#003462", "secondary-container": "#fddc98", "on-background": "#1c1c18", "inverse-surface": "#31312d", "on-secondary-fixed": "#261a00", "outline-variant": "#dcbfc6", "surface": "#fcf9f3", "inverse-primary": "#ffb1c7", "surface-tint": "#a92e60", "primary-container": "#7a003d", "on-error-container": "#93000a", "on-tertiary-container": "#97ab9a", "stone-cream": "#F9F6F0", "on-secondary-fixed-variant": "#59430e", "outline": "#897177", "on-surface-variant": "#564147", "primary": "#520027", "primary-fixed-dim": "#ffb1c7", "tertiary": "#182a1d", "surface-container-lowest": "#ffffff", "desert-sand": "#E8DFD1", "slate-neutral": "#808184", "secondary-fixed": "#ffdf9e", "surface-container-highest": "#e5e2dc", "inverse-on-surface": "#f3f0ea", "on-tertiary-fixed": "#0e1f13", "on-tertiary-fixed-variant": "#394b3d", "on-primary": "#ffffff", "on-secondary": "#ffffff", "background": "#fcf9f3", "on-secondary-container": "#785f28", "surface-container-high": "#ebe8e2", "on-primary-container": "#ff7ba8", "on-primary-fixed-variant": "#891248", "tertiary-container": "#2e4032", "terracotta": "#C85A32", "secondary": "#735b24", "surface-container-low": "#f6f3ed", "on-surface": "#1c1c18", "tertiary-fixed-dim": "#b7ccb9", "on-tertiary": "#ffffff", "tertiary-fixed": "#d3e8d5", "error": "#ba1a1a", "surface-bright": "#fcf9f3", "on-error": "#ffffff", "on-primary-fixed": "#3f001c", "secondary-fixed-dim": "#e3c381", "surface-container": "#f0eee8", "surface-dim": "#dcdad4", "deep-walnut": "#2C221E" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "margin-mobile": "1.25rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "margin": "3rem", "space-md": "1rem", "space-xxl": "4rem", "gutter": "1.5rem", "gutter-mobile": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "display-lg": [ "EB Garamond" ], "body-md": [ "Plus Jakarta Sans" ], "headline-sm": [ "EB Garamond" ], "label-sm": [ "Plus Jakarta Sans" ], "display-lg-mobile": [ "EB Garamond" ], "headline-md": [ "EB Garamond" ], "label-md": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ], "headline-lg": [ "EB Garamond" ], "headline-lg-mobile": [ "EB Garamond" ], "body-sm": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-lg": [ "3.5rem", { "lineHeight": "4rem", "letterSpacing": "-0.02em", "fontWeight": "500" } ], "body-md": [ "1rem", { "lineHeight": "1.5rem", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" } ], "label-sm": [ "0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.1em", "fontWeight": "700" } ], "display-lg-mobile": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "headline-md": [ "1.75rem", { "lineHeight": "2.25rem", "fontWeight": "500" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.08em", "fontWeight": "600" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" } ], "headline-lg": [ "2.5rem", { "lineHeight": "3rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-lg-mobile": [ "1.75rem", { "lineHeight": "2.25rem", "fontWeight": "600" } ], "body-sm": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" } ], "label-lg": [ "0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.05em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-stone-cream/95 backdrop-blur-md shadow-[0_2px_12px_-2px_rgba(44,34,30,0.06)]"><div class="bg-primary text-on-primary py-1 px-4 text-center"><div class="max-w-[1360px] mx-auto flex items-center justify-between text-on-primary font-label-sm text-label-sm tracking-wider uppercase"><div class="hidden md:flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span><span>Backed by King Abdullah II Fund for Development (KAFD)</span></div><p class="mx-auto md:mx-0 font-medium">✨ Celebrating Authentic Jordanian Craftsmanship • Ethically Handcrafted by Local Artisans • Downtown Amman &amp; City Mall Boutiques</p><div class="hidden lg:flex items-center gap-4"><a class="hover:text-secondary-fixed transition-colors flex items-center gap-1" href="tel:0791860820"><span class="material-symbols-outlined text-[14px]">call</span><span>07 9186 0820</span></a></div></div></div><div class="h-20 max-w-[1360px] mx-auto px-6 lg:px-12 flex items-center justify-between gap-6"><div class="flex items-center gap-4 flex-shrink-0"><img alt="Jo Shop Heritage Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zwPJcCgY2LZ8XlSDmNk9qO5R8rFM_fqy3oo81RZLc9FA3CQejWxr8kexJ6l5ZuEqF_wFiU9h9OEPY8afh8EHub81f-5d8n2wrwl8yva5JPXxkYIcbrnOtXb749rlC43ri6wc2i6r8IOeCrhRWhDy9GwVXSVUjp0h7ysEz7KNjeeAOWIH_2dcDqf8S_sLRNwmk98kXgvyU3OHTMr4TbmZ4QWbKgQCClq4xhn7fRxE"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">Jo Shop</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mt-0.5">Jordan Heritage Craft</span></div></div><nav class="hidden xl:flex items-center gap-7" data-active-classes="text-primary font-semibold"><a aria-current="page" class="uppercase tracking-wider transition-colors py-2 text-primary font-semibold" data-path="heritage-collections" href="#">Heritage Collections</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="bespoke-ceramics" href="#">Bespoke Ceramics</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="embroidered-textiles" href="#">Embroidered Textiles</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="gourmet-terroir" href="#">Gourmet Terroir</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="our-artisans-kafd-initiative" href="#">Our Artisans &amp; KAFD Initiative</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="store-locations-hours" href="#">Store Locations &amp; Hours</a></nav><div class="flex items-center gap-3 lg:gap-4 flex-shrink-0"><div class="relative hidden sm:block"><input class="bg-surface-container-lowest text-on-surface pl-9 pr-3 py-1.5 rounded-lg text-body-sm font-body-sm w-44 lg:w-56 placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="Search heirloom crafts..." type="text"><span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span></div><div class="flex items-center bg-surface-container-high rounded-lg px-2 py-1"><span class="font-label-sm text-label-sm text-on-surface font-semibold">JOD</span><span class="text-outline text-label-sm mx-1">|</span><span class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer">USD</span></div><a class="p-2 text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/962791860820" target="_blank" title="WhatsApp Concierge"><span class="material-symbols-outlined text-[20px]">chat</span></a><button class="relative p-2 text-on-surface-variant hover:text-primary transition-colors" title="Shopping Bag"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1 right-1 bg-primary text-on-primary font-label-sm text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Value Proposition Ticker / Ambient Provenance Stripe -->
+<section class="w-full bg-surface-container-high py-2.5 px-4 overflow-hidden">
+<div class="max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-terracotta">hotel_class</span>
+<span class="tracking-wider uppercase">Free Same-Day Amman Hotel Concierge Delivery on Orders 50+ JOD</span>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span class="tracking-wider uppercase">Royal KAFD Provenance Guarantee • Certificate of Authenticity in Every Crate</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-terracotta">flight_takeoff</span>
+<span class="tracking-wider uppercase">Worldwide Express Air Shipping to 64+ Countries</span>
+</div>
+</div>
+</section>
+<!-- Editorial Hero Section -->
+<section class="relative w-full overflow-hidden bg-stone-cream py-space-xl lg:py-space-xxl px-6 lg:px-12">
+<!-- Subtle Ambient Desert Glow Shapes -->
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 -left-20 w-80 h-80 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+<!-- Left Column: Editorial & Value Conversion -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Trust Anchor Chip -->
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-sm mb-6">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-deep-walnut tracking-wide">4.5 / 5.0 (200+ Reviews on Google)</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">KAFD Sovereign Initiative</span>
+</div>
+<!-- High-Impact Editorial Heading -->
+<h1 class="font-display-lg text-display-lg text-deep-walnut leading-none mb-6">
+          Authentic Jordanian Heritage, <br class="hidden sm:inline">
+<span class="italic font-normal text-primary-container">Handcrafted for the Modern World</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8 leading-relaxed">
+          Curated heirloom gifts, hand-thrown ceramics, delicate silk cross-stitch embroidery, and ancient olive grove terroir—ethically shaped by independent Jordanian master artisans under royal initiative.
+        </p>
+<!-- CTA Cluster -->
+<div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
+<a class="bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-4 px-8 rounded-lg shadow-md hover:shadow-xl transition-all flex items-center justify-center gap-2.5 font-bold" href="#bestsellers">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Shop Heritage Collections</span>
+</a>
+<a class="bg-surface-container-lowest hover:bg-surface-container-high text-deep-walnut font-label-md text-label-md uppercase tracking-wider py-4 px-7 rounded-lg shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 font-semibold" href="#boutiques">
+<span class="material-symbols-outlined text-[20px] text-terracotta">storefront</span>
+<span>Visit Amman Stores</span>
+</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary hover:text-primary-container py-3 px-4 flex items-center justify-center gap-1.5 font-bold transition-colors" href="#corporate">
+<span>Corporate Gifting</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Key Trust Badges Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full pt-4">
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">100% Authentic</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Registered Provenance</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-terracotta text-[24px]">groups</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">350+ Artisans</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">12 Governorates</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-kafd-royal-navy text-[24px]">account_balance</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">KAFD Initiative</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Socio-Economic Fund</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">local_shipping</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Global Delivery</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">DHL International</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Tactile Showcase Mosaic (3 Signature Heirlooms) -->
+<div class="lg:col-span-5 relative">
+<div class="grid grid-cols-2 gap-4 items-center">
+<!-- Card 1: Vase -->
+<div class="col-span-2 sm:col-span-1 bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-3">
+<img class="w-full h-full object-cover" data-alt="Handcrafted contemporary ceramic vase with red and ochre Petra sandstone swirling vein patterns, soft studio lighting highlighting the earthy matte texture, Jordanian pottery craftsmanship, luxury editorial product shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRXRaKSwR7hNxjMBDs2Mg_rNG7HMtbpqOk1PRj8kn6QTZhzI2FwqpSZISdYxuCrYcrScGJHdcu9eNu5oL2_v7YvvgrhR10fnecKJYsQOAbjL3WN_6wyBpIQf3hMgZt9s8FAyPDUz2hzzRRdnR7isJYdHW_wm14qcyWCjwSFL_aNs9I_AEsLW1q0n3jL3NCSBM4yfS_x0OQBJKErQ47bqKrFay-J7nYY9Fs7Z5oVZMn0VGZJkbrfA4ow">
+<span class="absolute top-2 left-2 bg-primary-container text-on-primary font-label-sm text-[10px] tracking-widest uppercase px-2 py-0.5 rounded">Featured Art</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Salt Potters Guild</span>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut leading-snug">Petra Rose Clay Vessel</h3>
+<p class="font-label-md text-label-md font-bold text-primary mt-1">42 JOD <span class="text-on-surface-variant font-normal">($59 USD)</span></p>
+</div>
+</div>
+<!-- Column 2 Stack: Textile & Gourmet Oil -->
+<div class="col-span-2 sm:col-span-1 flex flex-col gap-4">
+<!-- Card 2: Hand-stitched Silk Stole -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-desert-sand mb-2">
+<img class="w-full h-full object-cover" data-alt="Close up of traditional Jordanian red and ivory silk cross-stitch embroidery scarf resting on antique wooden table, intricate geometric Levantine needlework, tactile fabric texture, warm ambient light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9P4RJeT0-134kZI-apwyL842HxPS0PYvowOuexG6YsPuib7tvr_QU0C7hhqLInaiujsuzPAHRFab5v925Bssz2H2SEle9V0LO9ZBkda6qmuI1oIRRefpQcB80Ar9hy3x8lT6U9Ta9PWNX4eO8UPRmDSCc8glRaB4gsV-3ziOk6B4ss-CitVejJvgSLk6-_OsrMX9yT5c_Wo4mRNswwuWwJvyVF-vQM1XajTkT7eAzCLo2nnsTTVPgGw">
+<span class="absolute bottom-2 right-2 bg-stone-cream/90 backdrop-blur-sm text-deep-walnut font-label-sm text-[10px] uppercase font-bold px-2 py-0.5 rounded shadow-sm">Madaba Silk</span>
+</div>
+<h4 class="font-headline-sm text-[1.1rem] leading-tight text-deep-walnut">Heirloom Silk Stole</h4>
+<p class="font-label-sm text-label-sm text-primary font-bold">58 JOD <span class="text-on-surface-variant font-normal">($82 USD)</span></p>
+</div>
+<!-- Card 3: Ajloun Terroir Oil -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-desert-sand mb-2">
+<img class="w-full h-full object-cover" data-alt="Dark green artisanal glass bottle of cold pressed extra virgin olive oil from ancient Ajloun orchards Jordan with wax seal and kraft paper calligraphy tag on stone background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs72kZxDz7HZtpsDoMn1Ny5J11A971Ol4O_UUeEN9kSzILOSNYyk_VvFJ90KVffQQKZWgqwtqAS_5q-HaDjo-6xdg7i70edR_pBiVfz0IOBQDjA5-32Ak4THqShiOR24mC2nikzvEr1BFFKAWp9U2oFMJtNs5Xza7NG3dIH5i721ApcskODEfGdPHRvVHiW7dto940g_ibZKU9so8cSe3gEj2mC3lutuItlDEhIswVvzggRkfF5yVTww">
+<span class="absolute bottom-2 right-2 bg-surface-container-high/90 backdrop-blur-sm text-tertiary-container font-label-sm text-[10px] uppercase font-bold px-2 py-0.5 rounded shadow-sm">Harvest 2024</span>
+</div>
+<h4 class="font-headline-sm text-[1.1rem] leading-tight text-deep-walnut">Ajloun Ancient Olive Reserve</h4>
+<p class="font-label-sm text-label-sm text-primary font-bold">18 JOD <span class="text-on-surface-variant font-normal">($25 USD)</span></p>
+</div>
+</div>
+</div>
+<!-- Floating Certified Seal Marker -->
+<div class="absolute -bottom-6 -left-6 hidden sm:flex items-center gap-3 bg-surface-container-lowest p-3 rounded-xl shadow-xl">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">workspace_premium</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-deep-walnut">Guaranteed Origin</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant">Royal Patronage Standard</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Bestsellers Showcase & Direct Buy Grid -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-surface" id="bestsellers">
+<div class="max-w-[1360px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-widest mb-2 font-bold">
+<span class="w-6 h-0.5 bg-secondary"></span>
+<span>Direct From The Masters</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">Heirloom Bestsellers &amp; Handcrafted Relics</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-2">
+            Every creation is individually numbered, inspected for museum craftsmanship standards, and packaged in protective archival gift boxing.
+          </p>
+</div>
+<!-- Interactive Category Switcher -->
+<div class="flex flex-wrap gap-2">
+<button class="bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider px-4 py-2 rounded-lg font-bold shadow-sm">All Masterpieces</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm uppercase tracking-wider px-4 py-2 rounded-lg font-semibold transition-colors">Traditional Ceramics</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm uppercase tracking-wider px-4 py-2 rounded-lg font-semibold transition-colors">Embroidered Textiles</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm uppercase tracking-wider px-4 py-2 rounded-lg font-semibold transition-colors">Gourmet Terroir</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm uppercase tracking-wider px-4 py-2 rounded-lg font-semibold transition-colors">Gift Boxes</button>
+</div>
+</div>
+<!-- 6 High-Fidelity Product Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Jerash style ceramic platter hand painted with cobalt blue and sage green olive tree patterns on white glazed clay, authentic Jordanian artisan kitchenware on warm sandstone surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9P4RJeT0-134kZI-apwyL842HxPS0PYvowOuexG6YsPuib7tvr_QU0C7hhqLInaiujsuzPAHRFab5v925Bssz2H2SEle9V0LO9ZBkda6qmuI1oIRRefpQcB80Ar9hy3x8lT6U9Ta9PWNX4eO8UPRmDSCc8glRaB4gsV-3ziOk6B4ss-CitVejJvgSLk6-_OsrMX9yT5c_Wo4mRNswwuWwJvyVF-vQM1XajTkT7eAzCLo2nnsTTVPgGw">
+<span class="absolute top-3 left-3 bg-terracotta text-on-primary font-label-sm text-label-sm uppercase px-2.5 py-1 rounded shadow">Bestseller</span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow" title="Add to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">Jerash Ceramic Workshop</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.9 (48)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Jerash Hand-Painted Olive Branch Ceramic Platter
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Wheel-thrown by master artisans in northern Jordan using indigenous clays, individually hand-detailed with ancestral olive grove motifs.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">38 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($54 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">In Stock</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Jerash Hand-Painted Platter')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors" title="Quick View">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Salti heirloom hand embroidered table runner with intricate red and black silk geometric cross-stitch motifs, displayed folded neatly over a dark walnut table with olive sprigs nearby." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFJtV4lGBvXGv1-Hu8KizE-XqzO4YsXE30DgsEGGnrrBmNB1imO4TVMoE4YqB6FnhlKWEwuFflDGc3J6g_su8hP6eK5PpwvXnK8HmlIfciidaogjByT2zH-M1xpPjaXcGPl8Xc0-zuIDlC4QoaQPXsM8qk3ILhNZi-iRYYD0Yr9EjCuyWsnAh1r_x0jjOcap3qJY8B6mxA8v7NyTyc_hQtSP0C9zbgjpFkqN5fAadYIoL_oOfMcQPx2A">
+<span class="absolute top-3 left-3 bg-kafd-royal-navy text-on-primary font-label-sm text-label-sm uppercase px-2.5 py-1 rounded shadow">Artisan Signature</span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">As-Salt Heritage Guild</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>5.0 (32)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Salti Heirloom Cross-Stitch Table Runner (Pure Silk)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Over 40 hours of meticulous needlecraft by senior Salti craftswomen. Certified UNESCO Intangible Heritage pattern catalog #JO-TX22.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">75 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($106 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">Few Left</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Salti Heirloom Runner')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Luxury gourmet gift pairing featuring a glass jar of golden oak honey and a ceramic canister of wild mountain za'atar thyme from Ajloun Jordan set in an embossed wooden gift box." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_mgiS4y6na2fMxraPVJyL_NgA5y-cMd0hTlP1BjYkW5nUw5kTjsgTfA8JoJ_YrEbzQsQBqI4IjZx-PPR3s0Bdeq62kynW2eXhGqePi66MiB3rh9kK_RVLKIhKjEhLlnrCNaqKPpRF7YQDlDnSD_iSetJi6J5986dQYuxR2v15Y8JfTKKYt1VHdYAycVDWZQessHCUXmrT7nLTVFJPl9vH1zypHCuyO4vrjvDUH1jiZxLKI_2Tt3txVQ">
+<span class="absolute top-3 left-3 bg-tertiary-container text-on-primary font-label-sm text-label-sm uppercase px-2.5 py-1 rounded shadow">Gourmet Terroir</span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">Ajloun Forest Cooperative</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.8 (64)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Royal Reserve Ajloun Oak Honey &amp; Za'atar Set
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Wildcrafted mountain thyme blended with cold-pressed sumac and golden Raw Oak Forest Honey harvested from pristine northern Jordanian highlands.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">24 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($34 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">Harvest Batch</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Ajloun Honey &amp; Zaatar Set')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Trio of artisanal botanical soap bars infused with Dead Sea black mud and raw camel milk wrapped in organic twine and sealed with dark red sealing wax on smooth river stones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs72kZxDz7HZtpsDoMn1Ny5J11A971Ol4O_UUeEN9kSzILOSNYyk_VvFJ90KVffQQKZWgqwtqAS_5q-HaDjo-6xdg7i70edR_pBiVfz0IOBQDjA5-32Ak4THqShiOR24mC2nikzvEr1BFFKAWp9U2oFMJtNs5Xza7NG3dIH5i721ApcskODEfGdPHRvVHiW7dto940g_ibZKU9so8cSe3gEj2mC3lutuItlDEhIswVvzggRkfF5yVTww">
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">Wadi Araba Women's Lab</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.9 (91)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Dead Sea Mineral &amp; Camel Milk Soap Trio
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Hand-cured cold process soaps blending therapeutic Dead Sea black mineral silt, nourishing Bedouin camel milk, and virgin olive oil.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">16 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($23 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">Best Value</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Dead Sea Soap Trio')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Chiseled rose colored sandstone incense burner shaped like ancient Nabataean architectural capital with delicate wafts of frankincense smoke rising in a serene dimly lit boutique setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG6cIKqqFmnOv2MRK3_alGarUMw0IAJ5LeYSqFUMVNWi4GuU9HAS8h-aYPSWqZwL88XEogGBpHnhG-6ogDG5noh-deFZL42IlsqX-3FMN_cwT4cZsYB3KyCGTzJGevXIeIdT13aj1_NPDKq5eygWGEyBO_1kmq0bg8Fl9kax5l4j4BDDwMnuGuvUUIeGNy0_oNBjJjygI5FbzcFC_f_4ueFNkYPfEW_QqeoT9knboTFIUega6CKxQPQA">
+<span class="absolute top-3 left-3 bg-terracotta text-on-primary font-label-sm text-label-sm uppercase px-2.5 py-1 rounded shadow">Nabataean Legacy</span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">Wadi Musa Stonemasons</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.7 (29)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Hand-Chiseled Petra Rose Sandstone Mabkhara
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Carved from natural geological sandstone deposits near Petra, echoing Nabataean capital architectural relief forms. Includes pure frankincense tears.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">32 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($45 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">Hand Carved</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Petra Rose Sandstone Mabkhara')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sculptural wooden serving bowl crafted from dense ancient Mediterranean olive wood displaying dramatic dark swirling grain lines and a smooth polished finish on a linen tablecloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD39pbuDvFVOcUJS99vHBphoxKBDcAfvXvaxHBS0G-9TNkg-QWEG855VI1mJk0qknqwgY0nWcknVUgxEH6Z2amhgBoVG4e2ZqMuxRUYI4GNGkZVZTMTs8P5Xiu4P6yGgHbv7hUalWhU-5H38HMZSsa2x0Il07Gt4eIYgHZSlkoh0oFKLl_0hOSCwVtR3MdwXRP0Pvn9HjtlmWtUfzgqehElHnqFy6SWg6Dl-TSdLtNbeSwECOkjuKVwLg">
+<span class="absolute top-3 left-3 bg-secondary text-on-primary font-label-sm text-label-sm uppercase px-2.5 py-1 rounded shadow">Limited Harvest</span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="uppercase tracking-wider text-secondary font-bold">Al-Karak Woodturners</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>5.0 (17)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              Al-Karak Hand-Carved Olive Wood Serving Bowl
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              Sculpted solely from sustainably pruned centuries-old southern Jordanian olive boughs. Hand-treated with organic beeswax.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">48 JOD</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant ml-1.5">($68 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-terracotta bg-terracotta/10 px-2 py-0.5 rounded font-bold">5 Left</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('Al-Karak Olive Wood Serving Bowl')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The KAFD Artisan Empowerment Story & Social Impact -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-stone-cream relative overflow-hidden">
+<div class="max-w-[1360px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Editorial Story & Verified Metrics -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="inline-flex items-center gap-2 text-kafd-royal-navy font-label-md text-label-md uppercase tracking-widest mb-3 font-bold">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+<span>King Abdullah II Fund for Development (KAFD)</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut mb-6">
+            A Royal Mandate to Preserve Levantine Craftsmanship &amp; Empower Rural Creators
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+            The Jordanian Company for the Promotion of Heritage Products (Jo Shop) was established under the direct aegis of KAFD to transform Jordan's timeless handcraft legacy into sustainable, dignified livelihoods. Every dinar reinvests directly into rural village cooperatives, vocational training ateliers, and living wage compensation for independent women artisans.
+          </p>
+<!-- Impact Metrics Grid -->
+<div class="grid grid-cols-3 gap-4 mb-8 bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-primary leading-none">350+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2 uppercase tracking-wide">Master Artisans Supported</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-secondary leading-none">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2 uppercase tracking-wide">Governorates Unified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-tertiary leading-none">82%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2 uppercase tracking-wide">Female Cooperative Leadership</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md uppercase tracking-wider py-3.5 px-6 rounded-lg font-bold flex items-center gap-2 shadow-sm transition-all" href="#">
+<span>Read Artisan Chronicles</span>
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md uppercase tracking-wider py-3.5 px-6 rounded-lg font-semibold flex items-center gap-2 transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>2024 KAFD Impact Report (PDF)</span>
+</a>
+</div>
+</div>
+<!-- Right: Tactile Narrative Box & Master Artisan Portrait -->
+<div class="lg:col-span-6 relative">
+<div class="relative bg-desert-sand p-6 sm:p-8 rounded-2xl shadow-lg">
+<div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden mb-6 bg-surface-container-high shadow-md">
+<img class="w-full h-full object-cover" data-alt="An experienced elderly Jordanian craftswoman smiling warmly while hand weaving intricate traditional textile on a large wooden floor loom inside a sunlit stone studio atelier in Umm Qais." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA55vt10zcm01NhInK2PkH_wVj3eiLjkMFB1JLmYJm16cWAST4LxsFauyw9oKe3wOjO0v7SdYRQKtKC3_OYSEDB9WA8iKm74RkkR52KjNidNu5v96PXREj2D4cfMnF7aOUMK30tCx256UcPVwS_r64x3-ICd7fEsdPK9gTAfhZdyiMgyXnOmzcMAqsRChEkSagoiMsb5Fr5_DfSW9aa448nSnL7-nuq77NxJy4iPCLMj-SeyRntvkZBQw">
+<div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4">
+<span class="text-stone-cream font-label-sm text-label-sm uppercase tracking-wider font-semibold">Master Weaver Fatima Al-Zoubi • Irbid Northern Highlands</span>
+</div>
+</div>
+<!-- Artisan Quote -->
+<div class="bg-stone-cream p-6 rounded-xl relative shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[36px] absolute -top-4 -left-2 opacity-50">format_quote</span>
+<p class="font-display-lg text-[1.4rem] italic leading-relaxed text-deep-walnut mb-3">
+                “When someone in London, Tokyo, or Amman buys our embroidery, they are not merely purchasing a souvenir—they are holding my grandmother's prayers, our village history, and helping us educate our daughters with pride.”
+              </p>
+<div class="flex items-center justify-between pt-2">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Fatima Al-Zoubi</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Umm Qais Women’s Cooperative Leader (Partner Since 2018)</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs uppercase tracking-widest">
+                  KAFD
+                </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Corporate & VIP Diplomatic Gifting Services (B2B Engine) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-deep-walnut text-stone-cream relative overflow-hidden" id="corporate">
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Text & Spec Overview -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="inline-flex items-center gap-2 text-secondary-fixed font-label-md text-label-md uppercase tracking-widest mb-3 font-bold">
+<span class="material-symbols-outlined text-[18px]">military_tech</span>
+<span>Official State &amp; Corporate Gifting</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-stone-cream leading-tight mb-6">
+          Bespoke VIP Hampers &amp; Diplomatic Keepsakes
+        </h2>
+<p class="font-body-lg text-body-lg text-surface-container-high/90 mb-8 leading-relaxed">
+          Trusted by royal delegations, foreign embassies, multinational corporations, luxury hotels, and weddings throughout Amman. Jo Shop custom-curates museum-standard gift suites complete with custom engraved brass insignias, handcrafted cedar presentation boxes, and bilingual provenance certificates.
+        </p>
+<!-- Feature List -->
+<div class="space-y-4 font-body-md text-body-md text-surface-container-high/80 mb-8">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>Custom debossed leather tags with corporate logo or embassy seal.</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>Tiered pricing for bulk orders (from 20 to 2,000+ units) with dedicated account manager.</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>Direct white-glove delivery to Amman hotel suites, Queen Alia Airport VIP lounges, or conference halls.</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+<a class="bg-secondary-fixed hover:bg-secondary text-on-secondary-fixed hover:text-stone-cream font-label-md text-label-md uppercase tracking-wider py-4 px-8 rounded-lg font-bold flex items-center justify-center gap-2 shadow-lg transition-all" href="https://wa.me/962791860820?text=Hello%20Jo%20Shop,%20I%20would%20like%20to%20inquire%20about%20Corporate%20VIP%20Gifting" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>WhatsApp Instant VIP Quote</span>
+</a>
+<a class="bg-surface-container-highest/20 hover:bg-surface-container-highest/30 text-stone-cream font-label-md text-label-md uppercase tracking-wider py-4 px-6 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all" href="tel:0791860820">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Call Concierge: 07 9186 0820</span>
+</a>
+</div>
+</div>
+<!-- Right: Interactive Quick RFQ Form -->
+<div class="lg:col-span-6 bg-surface-container-lowest text-on-surface p-8 sm:p-10 rounded-2xl shadow-2xl">
+<div class="flex items-center justify-between mb-6 pb-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">Request Corporate Catalog</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Response guaranteed within 2 hours by senior curator.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[32px]">inventory_2</span>
+</div>
+<form class="space-y-4" onsubmit="handleCorporateSubmit(event)">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Company / Organization Name</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="e.g. Royal Jordanian / British Embassy" required="" type="text">
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Contact Person &amp; Title</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="Name &amp; Designation" required="" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Jordan Phone / WhatsApp</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="+962 7 XXXX XXXX" required="" type="tel">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Estimated Quantity</label>
+<select class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner">
+<option>20 – 50 Custom Gift Casks</option>
+<option>51 – 150 Diplomatic Suites</option>
+<option>150 – 500 VIP Event Boxes</option>
+<option>500+ Large Conference Orders</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Required Delivery Date</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" type="date">
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold mb-1">Customization Requirements</label>
+<textarea class="w-full bg-surface-container-low px-4 py-2 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="Mention branding seals, preferred item mix (e.g. ceramics, honey, soaps), or hotel delivery instructions..." rows="2"></textarea>
+</div>
+<button class="w-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3.5 px-6 rounded-lg font-bold shadow-md hover:shadow-xl transition-all" type="submit">
+            Submit VIP Inquiry for Instant Portfolio
+          </button>
+<div class="hidden text-center text-primary font-label-md text-label-md font-bold pt-2" id="corporateSuccessMsg">
+            ✓ Inquiry dispatched to Jo Shop VIP Concierge. We will message your WhatsApp shortly.
+          </div>
+</form>
+</div>
+</div>
+</section>
+<!-- Visit Our Amman Boutiques (Foot Traffic & In-Person Sales Engine) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-surface" id="boutiques">
+<div class="max-w-[1360px] mx-auto">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto mb-14">
+<div class="inline-flex items-center gap-2 text-terracotta font-label-md text-label-md uppercase tracking-widest mb-2 font-bold">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+<span>Tactile Sensory Experience</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">Visit Our Flagship Boutiques in Amman</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Experience the scents of Ajloun olive oils, touch the raw wool kilims, and watch master artisans at work. Complimentary cardamom-spiced Arabic coffee served daily to all visitors.
+        </p>
+</div>
+<!-- Two Physical Boutiques Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+<!-- Branch 1: Downtown & Citadel Atelier -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full h-64 bg-desert-sand overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Sunlit boutique interior of Jo Shop in Downtown Amman featuring vaulted stone arches, curated shelves of terracotta ceramics and handcrafted woven textiles, warm atmospheric lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRXRaKSwR7hNxjMBDs2Mg_rNG7HMtbpqOk1PRj8kn6QTZhzI2FwqpSZISdYxuCrYcrScGJHdcu9eNu5oL2_v7YvvgrhR10fnecKJYsQOAbjL3WN_6wyBpIQf3hMgZt9s8FAyPDUz2hzzRRdnR7isJYdHW_wm14qcyWCjwSFL_aNs9I_AEsLW1q0n3jL3NCSBM4yfS_x0OQBJKErQ47bqKrFay-J7nYY9Fs7Z5oVZMn0VGZJkbrfA4ow">
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm uppercase px-3 py-1 rounded-full font-bold flex items-center gap-1.5 shadow">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>Open Daily 9:00 AM – 11:00 PM</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-stone-cream/95 text-deep-walnut font-label-sm text-label-sm px-3 py-1 rounded shadow font-semibold">
+                Citadel &amp; Rainbow Corridor
+              </div>
+</div>
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between gap-4 mb-3">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">Downtown Citadel &amp; Zahran Atelier</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Between Historic Rainbow St. and Citadel Hill, Jabal Amman</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">location_on</span>
+</div>
+</div>
+<!-- Key Amenities -->
+<div class="grid grid-cols-2 gap-3 py-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">coffee</span>
+<span>Free Arabic Coffee &amp; Dates</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">inventory</span>
+<span>Complimentary Gift Wrapping</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Live Artisan Demonstrations</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span>Instant Hotel Suite Delivery</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-6 sm:p-8 pt-0 flex flex-col sm:flex-row gap-3">
+<a class="flex-1 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3.5 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all text-center" href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Directions on Google Maps</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md uppercase tracking-wider py-3.5 px-4 rounded-lg font-semibold flex items-center justify-center gap-2 transition-colors" href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span>Reserve Private Viewing</span>
+</a>
+</div>
+</div>
+<!-- Branch 2: City Mall Experience Boutique -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full h-64 bg-desert-sand overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-end modern luxury boutique interior inside City Mall Amman showcasing elegant illuminated display cases with Jordan heritage jewelry, olive wood carvings, and premium packaged dead sea terroir." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAItBOOgcmVRSK-ciVJTekmezzTOxh3YjzC9vIi99DcQUjTnqF6ujTw54zPX4k6PNmYpcdQ6uEAkQRTeVKi0Owg_yMp-X7RDFwv5S5sDeFCyYRKw__XMFb97FM8jrrwQ1NoOi7QrzhKzA1ePAWCmVV_wDneU8hBvbkLZu4cGm7FXmPNbD1EctxBCtpQNe5tPLnedT79Vq9oaXC6Fa-gdp0GA47b-NagKxrMIe6F43-8GjEypK1RnnRR7A">
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm uppercase px-3 py-1 rounded-full font-bold flex items-center gap-1.5 shadow">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>Open Daily 10:00 AM – 11:00 PM</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-stone-cream/95 text-deep-walnut font-label-sm text-label-sm px-3 py-1 rounded shadow font-semibold">
+                Amman West Shopping Hub
+              </div>
+</div>
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between gap-4 mb-3">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">City Mall Boutique</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Level 1, King Abdullah II St, Modern Commercial District, Amman</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">store</span>
+</div>
+</div>
+<!-- Key Amenities -->
+<div class="grid grid-cols-2 gap-3 py-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_parking</span>
+<span>Free Underground Mall Parking</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">bolt</span>
+<span>1-Hour Click &amp; Collect Service</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">credit_card</span>
+<span>All International Currencies / Cards</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">flight</span>
+<span>Duty Free Export Packaging</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-6 sm:p-8 pt-0 flex flex-col sm:flex-row gap-3">
+<a class="flex-1 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-3.5 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all text-center" href="https://maps.google.com/?q=City+Mall+Amman+Jordan" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Directions to City Mall</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md uppercase tracking-wider py-3.5 px-4 rounded-lg font-semibold flex items-center justify-center gap-2 transition-colors" href="tel:0791860820">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Store Desk</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Visual Amman Map Strip Container -->
+<div class="w-full h-56 rounded-2xl overflow-hidden shadow-inner relative flex items-center justify-center bg-desert-sand" data-location="Amman, Jordan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRy6FsUjqaGNCt58x1rBzhyO5vaW3hOZLE97yrdru9z5NTDXc4Rie55Ti1aFJsh_brtdR-VEuqbwyP1xSZEoy6t6sAGPHMGJ-5Zrc_cfpISdI1pB7uVjoPd9pPVSWC7gOtLhIQ4BBQ0qZkpUiA0Dd4uLyte2erL0hXgDQiQSS9z7nUy2OT50CjGW2BHxus2YRmRYhOw_zVHX_G0XJ1ocIEjtsanGsyW2yXtKTJg-7R')">
+<div class="bg-surface/90 backdrop-blur-md px-6 py-4 rounded-xl shadow-lg flex items-center gap-4 max-w-md mx-4">
+<span class="material-symbols-outlined text-terracotta text-[32px]">map</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Downtown &amp; City Mall Branches</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Both locations fully stocked with certified KAFD collections &amp; dedicated curators.</p>
+</div>
+</div>
+</div><div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4"><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg4u2kPMlVfdYb65nwqmMcH-Q61CuMiOhX7AfafG-2qdCgExEHB10dRDZT0yEG6IIDxuTide6L8pWT_LCUbWnZEYim0nKqIH9aRWpRHfQ8cYZbExVMuy8OIRv7tpww-61cS4MQBIKsPSL5aXST5fXvIm4g9oobpHgfoACGUZ9bILsGM2tG8iiOtHJPZvWZNlHxxQEAHeq5R3fB7bh3KZgawipBmP9q7mi3XTOyF5Kay6dIkAVKpJTfsw" alt="Jo Shop Jabal Amman Scenic Mountain Terrace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold uppercase tracking-wider flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">outdoor_grill</span>Amman Citadel Panoramic Terrace</span></div></div><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPvsKwhv4Prfklus4-4KK4rM2o6yaGeO8a_5olHb_MT09g3aY9NBLYGI59-FUXo73W2yjl226Lh4obpOKyvrP3eX0mA9HbdPC74ABdGlw26p78x6Lncm5UAnIzABMmgdwhZ4tSy5syvl1ehbZ0moC28qKN4aCz48vH20Je2TuI-2gatDPiS6_EKChskEoD4tkkP9g_g2Uizu6mh_-dLI53EmbZdwkg4icfs7NRzdQDFLVjQTnmubv2Rw" alt="Boutique Mezzanine &amp; Traditional Crafts" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold uppercase tracking-wider flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">storefront</span>Two-Story Heritage Atelier</span></div></div><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC11n49R8VhpgeEIGPK-D-bDB9gp-ec6Qsvb3DmKRDNBsnRgTie_xS8o8ehYA6PBS613Cp5CrXTJKyjp5lYxe5cC6cmJuRvHX3nNlHB46tSdy2Y_Ew9zzUfalTTuthA48G47LUDTqa9GERKdIAwXpIVzciaLwhm8zr6qr4Pql4ZZK6ic_SjQRjFLAZDj6xYEtJ2VhENPF3xoWEIa63RtO1n6GaPUkwWBtCE9knl7VH7JnMuUskISmoFrQ" alt="Jo Shop Historic Facade &amp; Natural Stone Archway" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold uppercase tracking-wider flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">verified</span>Historic Stone Portal &amp; Cafe</span></div></div></div>
+</div>
+</section>
+<!-- Customer Reviews & Social Proof Carousel Cards (4.5/5 Stars Verified) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-stone-cream">
+<div class="max-w-[1360px] mx-auto">
+<div class="flex flex-col md:flex-row items-start md:items-end justify-between mb-12 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-widest mb-2 font-bold">
+<span class="material-symbols-outlined text-[18px]">reviews</span>
+<span>Voices of Our Patrons</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">Travelers &amp; Connoisseurs Share Their Praise</h2>
+</div>
+<a href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-surface-container-lowest hover:bg-surface-container-high transition-colors px-4 py-2 rounded-xl shadow-sm"><div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-bold text-sm">G</div><div class="flex flex-col"><span class="font-label-sm text-label-sm font-bold text-deep-walnut">4.5 / 5.0 Star Rating</span><span class="font-label-sm text-[10px] text-on-surface-variant flex items-center gap-1">Over 200+ Verified Reviews on Google Maps <span class="material-symbols-outlined text-[12px]">open_in_new</span></span></div></a>
+</div>
+<!-- Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6 leading-relaxed">
+              “Far beyond a typical souvenir shop. Jo Shop is an authentic cultural gem. The Jerash ceramic bowl and wild Ajloun honey were carefully boxed in protective wooden crates with artisan signature cards. Delivered right to my room at the St. Regis Amman within 2 hours!”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/50 text-deep-walnut font-bold flex items-center justify-center font-label-md">
+              EM
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">Elena Moretti</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Cultural Traveler • Milan, Italy</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6 leading-relaxed">
+              “We ordered 120 custom embroidered gift hampers for our regional diplomatic summit. The KAFD artisan stamp, wax seals, and direct WhatsApp concierge support from the Downtown Amman store made the entire execution flawless.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary font-bold flex items-center justify-center font-label-md">
+              TA
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">Tariq Al-Kurdi</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Protocol Officer • Amman</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6 leading-relaxed">
+              “Knowing that 100% of the proceeds support rural craftswomen across Jordan gave our gifts so much soul. The handmade olive wood bowl and Petra rose sandstone burner are pride of place on our dinner table back home in New York.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-deep-walnut font-bold flex items-center justify-center font-label-md">
+              DR
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">David &amp; Rachel Vance</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Visitors from Brooklyn, NY</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comprehensive Value Propositions Bar -->
+<section class="w-full bg-surface-container-highest py-10 px-6 lg:px-12">
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">room_service</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Free Amman Hotel Delivery</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Same-day delivery to any hotel concierge in Amman on orders over 50 JOD.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">public</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Worldwide Courier Export</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">DHL door-to-door tracked transit in bespoke shock-absorbing wooden crates.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">verified_user</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Official Authenticity Seal</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Each artifact includes archival catalog number &amp; artisan cooperative certificate.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">volunteer_activism</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">Direct Artisan Impact</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Backed by King Abdullah II Fund for Development (KAFD) fair wage standards.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating Mobile/Desktop Fast Conversion Assist Bar -->
+<aside class="fixed bottom-4 right-4 z-40 flex items-center gap-3">
+<!-- Quick WhatsApp Support -->
+<a class="bg-primary-container text-on-primary font-label-md text-label-md uppercase tracking-wider py-3 px-5 rounded-full shadow-2xl flex items-center gap-2 hover:bg-primary transition-all font-bold group" href="https://wa.me/962791860820?text=Hello%20Jo%20Shop%20Concierge,%20I%20have%20an%20inquiry" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">chat</span>
+<span class="hidden sm:inline">Concierge Support</span>
+</a>
+<!-- Click to Call -->
+<a class="w-12 h-12 rounded-full bg-deep-walnut text-stone-cream shadow-2xl flex items-center justify-center hover:bg-primary transition-colors" href="tel:0791860820" title="Call Concierge Directly: 07 9186 0820">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+</aside>
+<!-- Interactive Bag Toast Notification (JS Triggered) -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-deep-walnut text-stone-cream px-6 py-3 rounded-xl shadow-2xl flex items-center gap-3 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4" id="bagToast">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium" id="toastText">Item added to your Heritage Bag</span>
+</div>
+<script>
+    function addToBagNotification(itemName) {
+      const toast = document.getElementById('bagToast');
+      const text = document.getElementById('toastText');
+      if (toast && text) {
+        text.innerText = 'Added "' + itemName + '" to your Heritage Bag';
+        toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        }, 3000);
+      }
+    }
+
+    function handleCorporateSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('corporateSuccessMsg');
+      if (msg) {
+        msg.classList.remove('hidden');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-stone-cream text-on-surface shadow-[0_-2px_10px_rgba(44,34,30,0.03)] mt-space-xxl"><div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-12"><div class="lg:col-span-4"><div class="flex items-center gap-3 mb-4"><img alt="Jo Shop Heritage Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zwPJcCgY2LZ8XlSDmNk9qO5R8rFM_fqy3oo81RZLc9FA3CQejWxr8kexJ6l5ZuEqF_wFiU9h9OEPY8afh8EHub81f-5d8n2wrwl8yva5JPXxkYIcbrnOtXb749rlC43ri6wc2i6r8IOeCrhRWhDy9GwVXSVUjp0h7ysEz7KNjeeAOWIH_2dcDqf8S_sLRNwmk98kXgvyU3OHTMr4TbmZ4QWbKgQCClq4xhn7fRxE"><span class="font-headline-sm text-headline-sm text-primary">Jo Shop Heritage</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6">An official socio-economic initiative under the royal patronage of the King Abdullah II Fund for Development (KAFD). Dedicated to empowering local craftswomen, master potters, and traditional weavers across the Hashemite Kingdom of Jordan.</p><div class="inline-flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-lg"><span class="material-symbols-outlined text-secondary text-[20px]">star</span><div class="flex flex-col"><span class="font-label-sm text-label-sm font-bold text-on-surface">4.5 / 5.0 Rating</span><span class="font-label-sm text-[10px] text-on-surface-variant">Verified Google Boutique Reviews</span></div></div></div><div class="lg:col-span-3"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">Flagship Boutiques</h4><div class="space-y-4 font-body-sm text-body-sm text-on-surface-variant"><div><p class="font-semibold text-on-surface">Downtown Citadel &amp; Zahran Atelier</p><p>Rainbow Street Corridor, Jabal Amman</p><p class="text-label-sm text-secondary font-medium mt-0.5">Daily: 9:00 AM – 11:00 PM</p></div><div><p class="font-semibold text-on-surface">City Mall Experience Store</p><p>Level 1, King Abdullah II St, Amman</p><p class="text-label-sm text-secondary font-medium mt-0.5">Daily: 10:00 AM – 11:00 PM</p></div><div class="pt-1"><p class="text-primary font-medium flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">call</span>Direct Concierge: 07 9186 0820</p></div></div></div><div class="lg:col-span-2"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">Curated Crafts</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Madaba Mosaics</a></li><li><a class="hover:text-primary transition-colors" href="#">Salt Pottery &amp; Clay</a></li><li><a class="hover:text-primary transition-colors" href="#">Bedouin Woven Kilims</a></li><li><a class="hover:text-primary transition-colors" href="#">Ajloun Olive Terroir</a></li><li><a class="hover:text-primary transition-colors" href="#">Dead Sea Artisanal Salts</a></li><li><a class="hover:text-primary transition-colors" href="#">KAFD Impact Report</a></li></ul></div><div class="lg:col-span-3"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">Global Shipping &amp; Stories</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Receive archival artisan journals, provenance releases, and international DHL door-to-door shipping privileges.</p><form class="flex flex-col gap-2.5"><input class="bg-surface-container-lowest text-on-surface px-3 py-2 rounded-lg text-body-sm font-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="Your official email address" type="email"><button class="bg-primary-container text-on-primary font-label-md text-label-md uppercase tracking-wider py-2.5 px-4 rounded-lg hover:bg-primary transition-colors text-center font-bold" type="button">Join The Heritage Circle</button></form></div></div><div class="pt-8 mt-6 flex flex-col md:flex-row items-center justify-between text-on-surface-variant font-label-sm text-label-sm gap-4"><p>© 2025 Jordanian Company for the Promotion of Heritage Products (Jo Shop). Supported by KAFD.</p><div class="flex items-center gap-6"><a class="hover:text-on-surface transition-colors" href="#">Fair Trade Provenance</a><a class="hover:text-on-surface transition-colors" href="#">Ethical Reinvestment</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Heritage Curation</a></div></div></div></footer>
+
+</body></html>

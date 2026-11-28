@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-variant": "#e5e2dc", "error-container": "#ffdad6", "primary-fixed": "#ffd9e2", "kafd-royal-navy": "#003462", "secondary-container": "#fddc98", "on-background": "#1c1c18", "inverse-surface": "#31312d", "on-secondary-fixed": "#261a00", "outline-variant": "#dcbfc6", "surface": "#fcf9f3", "inverse-primary": "#ffb1c7", "surface-tint": "#a92e60", "primary-container": "#7a003d", "on-error-container": "#93000a", "on-tertiary-container": "#97ab9a", "stone-cream": "#F9F6F0", "on-secondary-fixed-variant": "#59430e", "outline": "#897177", "on-surface-variant": "#564147", "primary": "#520027", "primary-fixed-dim": "#ffb1c7", "tertiary": "#182a1d", "surface-container-lowest": "#ffffff", "desert-sand": "#E8DFD1", "slate-neutral": "#808184", "secondary-fixed": "#ffdf9e", "surface-container-highest": "#e5e2dc", "inverse-on-surface": "#f3f0ea", "on-tertiary-fixed": "#0e1f13", "on-tertiary-fixed-variant": "#394b3d", "on-primary": "#ffffff", "on-secondary": "#ffffff", "background": "#fcf9f3", "on-secondary-container": "#785f28", "surface-container-high": "#ebe8e2", "on-primary-container": "#ff7ba8", "on-primary-fixed-variant": "#891248", "tertiary-container": "#2e4032", "terracotta": "#C85A32", "secondary": "#735b24", "surface-container-low": "#f6f3ed", "on-surface": "#1c1c18", "tertiary-fixed-dim": "#b7ccb9", "on-tertiary": "#ffffff", "tertiary-fixed": "#d3e8d5", "error": "#ba1a1a", "surface-bright": "#fcf9f3", "on-error": "#ffffff", "on-primary-fixed": "#3f001c", "secondary-fixed-dim": "#e3c381", "surface-container": "#f0eee8", "surface-dim": "#dcdad4", "deep-walnut": "#2C221E" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "margin-mobile": "1.25rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "margin": "3rem", "space-md": "1rem", "space-xxl": "4rem", "gutter": "1.5rem", "gutter-mobile": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "display-lg": [ "Cairo", "EB Garamond", "serif" ], "body-md": [ "Tajawal", "Cairo", "Plus Jakarta Sans", "sans-serif" ], "headline-sm": [ "Cairo", "EB Garamond", "serif" ], "label-sm": [ "Cairo", "Plus Jakarta Sans", "sans-serif" ], "display-lg-mobile": [ "Cairo", "EB Garamond", "serif" ], "headline-md": [ "Cairo", "EB Garamond", "serif" ], "label-md": [ "Cairo", "Plus Jakarta Sans", "sans-serif" ], "body-lg": [ "Tajawal", "Cairo", "Plus Jakarta Sans", "sans-serif" ], "headline-lg": [ "Cairo", "EB Garamond", "serif" ], "headline-lg-mobile": [ "Cairo", "EB Garamond", "serif" ], "body-sm": [ "Tajawal", "Cairo", "Plus Jakarta Sans", "sans-serif" ], "label-lg": [ "Cairo", "Plus Jakarta Sans", "sans-serif" ] }, "fontSize": { "display-lg": [ "3.25rem", { "lineHeight": "4.25rem", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "body-md": [ "1rem", { "lineHeight": "1.65rem", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.85rem", "fontWeight": "700" } ], "label-sm": [ "0.75rem", { "lineHeight": "1rem", "fontWeight": "600" } ], "display-lg-mobile": [ "2.25rem", { "lineHeight": "3rem", "fontWeight": "700" } ], "headline-md": [ "1.75rem", { "lineHeight": "2.35rem", "fontWeight": "700" } ], "label-md": [ "0.8125rem", { "lineHeight": "1.15rem", "fontWeight": "600" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.85rem", "fontWeight": "400" } ], "headline-lg": [ "2.35rem", { "lineHeight": "3.1rem", "fontWeight": "700" } ], "headline-lg-mobile": [ "1.75rem", { "lineHeight": "2.35rem", "fontWeight": "700" } ], "body-sm": [ "0.875rem", { "lineHeight": "1.4rem", "fontWeight": "400" } ], "label-lg": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-stone-cream/95 backdrop-blur-md shadow-[0_2px_12px_-2px_rgba(44,34,30,0.06)]"><div class="bg-primary text-on-primary py-1.5 px-4 text-center"><div class="max-w-[1360px] mx-auto flex items-center justify-between text-on-primary font-label-sm text-label-sm"><div class="hidden md:flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span><span>بدعم من صندوق الملك عبد الله الثاني للتنمية (KAFD)</span></div><p class="mx-auto md:mx-0 font-medium">✨ نحتفي بالحرفية الأردنية الأصيلة • صُنع يدوياً بأخلاقيات عالية بأيدي حرفيين محليين • فروع وسط البلد وسيتي مول</p><div class="hidden lg:flex items-center gap-4"><a class="hover:text-secondary-fixed transition-colors flex items-center gap-1" href="https://wa.me/962791860820" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[14px]">chat</span><span>واتساب</span></a><span class="text-on-primary/40">|</span><a class="hover:text-secondary-fixed transition-colors flex items-center gap-1" dir="ltr" href="tel:0791860820"><span>07 9186 0820</span><span class="material-symbols-outlined text-[14px]">call</span></a></div></div></div><div class="h-20 max-w-[1360px] mx-auto px-6 lg:px-12 flex items-center justify-between gap-6"><div class="flex items-center gap-4 flex-shrink-0"><img alt="شعار جو شوب للتراث" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zwPJcCgY2LZ8XlSDmNk9qO5R8rFM_fqy3oo81RZLc9FA3CQejWxr8kexJ6l5ZuEqF_wFiU9h9OEPY8afh8EHub81f-5d8n2wrwl8yva5JPXxkYIcbrnOtXb749rlC43ri6wc2i6r8IOeCrhRWhDy9GwVXSVUjp0h7ysEz7KNjeeAOWIH_2dcDqf8S_sLRNwmk98kXgvyU3OHTMr4TbmZ4QWbKgQCClq4xhn7fRxE"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">جو شوب <span class="text-sm font-normal text-on-surface-variant">(Jo Shop)</span></span><span class="font-label-sm text-label-sm text-secondary mt-0.5">التراث الأردني الأصيل</span></div></div><nav class="hidden xl:flex items-center gap-7" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors py-2 text-primary font-semibold" data-path="heritage-collections" href="#bestsellers">مجموعات التراث</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="bespoke-ceramics" href="#bestsellers">الخزف اليدوي</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="embroidered-textiles" href="#bestsellers">المطرزات التراثية</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="gourmet-terroir" href="#bestsellers">خيرات الأرض</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="our-artisans-kafd-initiative" href="#kafd-story">حرفيونا ومبادرة KAFD</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="store-locations-hours" href="#boutiques">فروعنا وساعات العمل</a></nav><div class="flex items-center gap-3 lg:gap-4 flex-shrink-0"><div class="relative hidden sm:block"><input class="bg-surface-container-lowest text-on-surface pr-9 pl-3 py-1.5 rounded-lg text-body-sm font-body-sm w-44 lg:w-56 placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="ابحث عن تحفة تراثية..." type="text"/><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span></div><div class="flex items-center bg-surface-container-high rounded-lg px-2 py-1"><span class="font-label-sm text-label-sm text-on-surface font-semibold">د.أ</span><span class="text-outline text-label-sm mx-1">|</span><span class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer">USD</span></div><a class="p-2 text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/962791860820" rel="noopener noreferrer" target="_blank" title="خدمة العملاء عبر واتساب"><span class="material-symbols-outlined text-[20px]">chat</span></a><button class="relative p-2 text-on-surface-variant hover:text-primary transition-colors" title="حقيبة التسوق"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1 left-1 bg-primary text-on-primary font-label-sm text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Value Proposition Ticker / Ambient Provenance Stripe -->
+<section class="w-full bg-surface-container-high py-2.5 px-4 overflow-hidden">
+<div class="max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-terracotta">hotel_class</span>
+<span>توصيل مجاني في نفس اليوم لفنادق عمّان للطلبات فوق 50 د.أ</span>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>ضمان الأصالة الملكي (KAFD) • شهادة منشأ موثقة مع كل طلب</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-terracotta">flight_takeoff</span>
+<span>شحن جوي دولي سريع إلى أكثر من 64 دولة حول العالم</span>
+</div>
+</div>
+</section>
+<!-- Editorial Hero Section -->
+<section class="relative w-full overflow-hidden bg-stone-cream py-space-xl lg:py-space-xxl px-6 lg:px-12">
+<!-- Subtle Ambient Desert Glow Shapes -->
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 -right-20 w-80 h-80 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+<!-- Right Column (in RTL): Editorial & Value Conversion -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Trust Anchor Chip -->
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-sm mb-6">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-deep-walnut">4.5 / 5.0 (أكثر من 200 تقييم على Google)</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مبادرة صندوق الملك عبد الله الثاني للتنمية</span>
+</div>
+<!-- High-Impact Editorial Heading -->
+<h1 class="font-display-lg text-display-lg text-deep-walnut leading-tight mb-6">
+          التراث الأردني الأصيل، <br class="hidden sm:inline"/>
+<span class="font-normal text-primary-container">صُنع يدوياً ليعيش في العالم الحديث</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8 leading-relaxed">
+          هدايا تراثية منتقاة بعناية، خزف مشكّل يدوياً، تطريز حريري متقن، وخيرات بساتين الزيتون العريقة—صُنعت بأخلاقيات عالية بأيدي أمهر الحرفيين الأردنيين تحت مظلة المبادرة الملكية.
+        </p>
+<!-- CTA Cluster -->
+<div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
+<a class="bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-4 px-8 rounded-lg shadow-md hover:shadow-xl transition-all flex items-center justify-center gap-2.5 font-bold" href="#bestsellers">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>تسوق مجموعات التراث</span>
+</a>
+<a class="bg-surface-container-lowest hover:bg-surface-container-high text-deep-walnut font-label-md text-label-md py-4 px-7 rounded-lg shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 font-semibold" href="#boutiques">
+<span class="material-symbols-outlined text-[20px] text-terracotta">storefront</span>
+<span>زيارة فروع عمّان</span>
+</a>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container py-3 px-4 flex items-center justify-center gap-1.5 font-bold transition-colors" href="#corporate">
+<span>هدايا الشركات</span>
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</a>
+</div>
+<!-- Key Trust Badges Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full pt-4">
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">أصالة 100%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">منشأ أردني مسجل</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-terracotta text-[24px]">groups</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">+350 حرفي</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">في 12 محافظة</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-kafd-royal-navy text-[24px]">account_balance</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">مبادرة KAFD</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">أثر اجتماعي وتنموي</span>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest/80 p-3 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">local_shipping</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">شحن عالمي</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">عبر DHL الدولي</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Left Column (in RTL): Tactile Showcase Mosaic (3 Signature Heirlooms) -->
+<div class="lg:col-span-5 relative">
+<div class="grid grid-cols-2 gap-4 items-center">
+<!-- Card 1: Vase -->
+<div class="col-span-2 sm:col-span-1 bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-3">
+<img alt="مزهرية فخارية يدوية بنقوش الحجر الوردي البتراوي" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRXRaKSwR7hNxjMBDs2Mg_rNG7HMtbpqOk1PRj8kn6QTZhzI2FwqpSZISdYxuCrYcrScGJHdcu9eNu5oL2_v7YvvgrhR10fnecKJYsQOAbjL3WN_6wyBpIQf3hMgZt9s8FAyPDUz2hzzRRdnR7isJYdHW_wm14qcyWCjwSFL_aNs9I_AEsLW1q0n3jL3NCSBM4yfS_x0OQBJKErQ47bqKrFay-J7nYY9Fs7Z5oVZMn0VGZJkbrfA4ow"/>
+<span class="absolute top-2 right-2 bg-primary-container text-on-primary font-label-sm text-[10px] px-2 py-0.5 rounded">تحفة مميزة</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary">نقابة خزافي السلط</span>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut leading-snug">مزهرية طين البتراء الوردي</h3>
+<p class="font-label-md text-label-md font-bold text-primary mt-1">42 د.أ <span class="text-on-surface-variant font-normal">($59 USD)</span></p>
+</div>
+</div>
+<!-- Column 2 Stack: Textile & Gourmet Oil -->
+<div class="col-span-2 sm:col-span-1 flex flex-col gap-4">
+<!-- Card 2: Hand-stitched Silk Stole -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-desert-sand mb-2">
+<img alt="شال حريري مطرز يدوياً بغرزة الصليب الأردنية التقليدية" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9P4RJeT0-134kZI-apwyL842HxPS0PYvowOuexG6YsPuib7tvr_QU0C7hhqLInaiujsuzPAHRFab5v925Bssz2H2SEle9V0LO9ZBkda6qmuI1oIRRefpQcB80Ar9hy3x8lT6U9Ta9PWNX4eO8UPRmDSCc8glRaB4gsV-3ziOk6B4ss-CitVejJvgSLk6-_OsrMX9yT5c_Wo4mRNswwuWwJvyVF-vQM1XajTkT7eAzCLo2nnsTTVPgGw"/>
+<span class="absolute bottom-2 left-2 bg-stone-cream/90 backdrop-blur-sm text-deep-walnut font-label-sm text-[10px] font-bold px-2 py-0.5 rounded shadow-sm">حرير مادبا</span>
+</div>
+<h4 class="font-headline-sm text-[1.1rem] leading-tight text-deep-walnut">شال حريري مطرز يدوياً</h4>
+<p class="font-label-sm text-label-sm text-primary font-bold">58 د.أ <span class="text-on-surface-variant font-normal">($82 USD)</span></p>
+</div>
+<!-- Card 3: Ajloun Terroir Oil -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-md transition-transform hover:-translate-y-1">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-desert-sand mb-2">
+<img alt="زيت زيتون بكر ممتاز معصور على البارد من بساتين عجلون العريقة" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs72kZxDz7HZtpsDoMn1Ny5J11A971Ol4O_UUeEN9kSzILOSNYyk_VvFJ90KVffQQKZWgqwtqAS_5q-HaDjo-6xdg7i70edR_pBiVfz0IOBQDjA5-32Ak4THqShiOR24mC2nikzvEr1BFFKAWp9U2oFMJtNs5Xza7NG3dIH5i721ApcskODEfGdPHRvVHiW7dto940g_ibZKU9so8cSe3gEj2mC3lutuItlDEhIswVvzggRkfF5yVTww"/>
+<span class="absolute bottom-2 left-2 bg-surface-container-high/90 backdrop-blur-sm text-tertiary-container font-label-sm text-[10px] font-bold px-2 py-0.5 rounded shadow-sm">قطفة 2024</span>
+</div>
+<h4 class="font-headline-sm text-[1.1rem] leading-tight text-deep-walnut">زيت زيتون عجلون العتيق</h4>
+<p class="font-label-sm text-label-sm text-primary font-bold">18 د.أ <span class="text-on-surface-variant font-normal">($25 USD)</span></p>
+</div>
+</div>
+</div>
+<!-- Floating Certified Seal Marker -->
+<div class="absolute -bottom-6 -right-6 hidden sm:flex items-center gap-3 bg-surface-container-lowest p-3 rounded-xl shadow-xl">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">workspace_premium</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-deep-walnut">منشأ مضمون</p>
+<p class="font-label-sm text-[11px] text-on-surface-variant">بمعايير الرعاية الملكية</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Bestsellers Showcase & Direct Buy Grid -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-surface" id="bestsellers">
+<div class="max-w-[1360px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md mb-2 font-bold">
+<span class="w-6 h-0.5 bg-secondary"></span>
+<span>مباشرة من أيادي الحرفيين</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">الأكثر مبيعاً والقطع التراثية النادرة</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-2">
+            كل قطعة مرقّمة بشكل فردي، ومفحوصة وفق أعلى معايير الجودة المتحفية، ومغلفة في صناديق هدايا فاخرة تحفظ قيمتها.
+          </p>
+</div>
+<!-- Interactive Category Switcher -->
+<div class="flex flex-wrap gap-2">
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-4 py-2 rounded-lg font-bold shadow-sm">جميع التحف</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm px-4 py-2 rounded-lg font-semibold transition-colors">الخزف التقليدي</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm px-4 py-2 rounded-lg font-semibold transition-colors">المطرزات التراثية</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm px-4 py-2 rounded-lg font-semibold transition-colors">خيرات الأرض</button>
+<button class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-sm text-label-sm px-4 py-2 rounded-lg font-semibold transition-colors">صناديق الهدايا</button>
+</div>
+</div>
+<!-- 6 High-Fidelity Product Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="طبق خزفي من جرش مرسوم يدوياً بأغصان الزيتون" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9P4RJeT0-134kZI-apwyL842HxPS0PYvowOuexG6YsPuib7tvr_QU0C7hhqLInaiujsuzPAHRFab5v925Bssz2H2SEle9V0LO9ZBkda6qmuI1oIRRefpQcB80Ar9hy3x8lT6U9Ta9PWNX4eO8UPRmDSCc8glRaB4gsV-3ziOk6B4ss-CitVejJvgSLk6-_OsrMX9yT5c_Wo4mRNswwuWwJvyVF-vQM1XajTkT7eAzCLo2nnsTTVPgGw"/>
+<span class="absolute top-3 right-3 bg-terracotta text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded shadow">الأكثر مبيعاً</span>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow" title="إضافة للمفضلة">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">مشغل خزف جرش</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.9 (48)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              طبق خزفي جراشي مرسوم يدوياً بغصن الزيتون
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              مشكّل على دولاب الفخار في شمال الأردن باستخدام الطين المحلي، ومزخرف يدوياً برسومات بساتين الزيتون العريقة.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">38 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($54 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">متوفر</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('طبق خزفي جراشي مرسوم يدوياً')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors" title="معاينة سريعة">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="مفرش طاولة سلطي مطرز يدوياً بالحرير" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFJtV4lGBvXGv1-Hu8KizE-XqzO4YsXE30DgsEGGnrrBmNB1imO4TVMoE4YqB6FnhlKWEwuFflDGc3J6g_su8hP6eK5PpwvXnK8HmlIfciidaogjByT2zH-M1xpPjaXcGPl8Xc0-zuIDlC4QoaQPXsM8qk3ILhNZi-iRYYD0Yr9EjCuyWsnAh1r_x0jjOcap3qJY8B6mxA8v7NyTyc_hQtSP0C9zbgjpFkqN5fAadYIoL_oOfMcQPx2A"/>
+<span class="absolute top-3 right-3 bg-kafd-royal-navy text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded shadow">توقيع الحرفية</span>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">جمعية تراث السلط</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>5.0 (32)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              مفرش طاولة سلطي مطرز يدوياً (حرير خالص)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              أكثر من 40 ساعة من التطريز اليدوي المتقن بأيدي حرفيات السلط. نقوش تراثية موثقة ضمن قوائم اليونسكو للتراث غير المادي.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">75 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($106 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">كمية محدودة</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('مفرش طاولة سلطي مطرز')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="مجموعة عسل السنديان العجلوني والزعتر الجبلي" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_mgiS4y6na2fMxraPVJyL_NgA5y-cMd0hTlP1BjYkW5nUw5kTjsgTfA8JoJ_YrEbzQsQBqI4IjZx-PPR3s0Bdeq62kynW2eXhGqePi66MiB3rh9kK_RVLKIhKjEhLlnrCNaqKPpRF7YQDlDnSD_iSetJi6J5986dQYuxR2v15Y8JfTKKYt1VHdYAycVDWZQessHCUXmrT7nLTVFJPl9vH1zypHCuyO4vrjvDUH1jiZxLKI_2Tt3txVQ"/>
+<span class="absolute top-3 right-3 bg-tertiary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded shadow">خيرات الأرض</span>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">تعاونية غابات عجلون</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.8 (64)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              مجموعة عسل السنديان العجلوني والزعتر البري الفاخر
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              زعتر جبلي بري ممزوج بالسماق البلدي وعسل السنديان الذهبي الخام المقطوف من مرتفعات عجلون الشمالية النقية.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">24 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($34 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">إنتاج موسمي</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('مجموعة عسل السنديان والزعتر')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="ثلاثية صابون طين البحر الميت وحليب النوق" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs72kZxDz7HZtpsDoMn1Ny5J11A971Ol4O_UUeEN9kSzILOSNYyk_VvFJ90KVffQQKZWgqwtqAS_5q-HaDjo-6xdg7i70edR_pBiVfz0IOBQDjA5-32Ak4THqShiOR24mC2nikzvEr1BFFKAWp9U2oFMJtNs5Xza7NG3dIH5i721ApcskODEfGdPHRvVHiW7dto940g_ibZKU9so8cSe3gEj2mC3lutuItlDEhIswVvzggRkfF5yVTww"/>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">مختبر سيدات وادي عربة</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.9 (91)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              ثلاثية صابون معادن البحر الميت وحليب النوق
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              صابون طبيعي مصنّع على البارد يمزج بين طين البحر الميت الأسود الغني بالمعادن، وحليب النوق المغذي، وزيت الزيتون البكر.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">16 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($23 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">أفضل قيمة</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('ثلاثية صابون البحر الميت')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="مبخرة من الحجر الرملي الوردي البتراوي المنحوت يدوياً" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG6cIKqqFmnOv2MRK3_alGarUMw0IAJ5LeYSqFUMVNWi4GuU9HAS8h-aYPSWqZwL88XEogGBpHnhG-6ogDG5noh-deFZL42IlsqX-3FMN_cwT4cZsYB3KyCGTzJGevXIeIdT13aj1_NPDKq5eygWGEyBO_1kmq0bg8Fl9kax5l4j4BDDwMnuGuvUUIeGNy0_oNBjJjygI5FbzcFC_f_4ueFNkYPfEW_QqeoT9knboTFIUega6CKxQPQA"/>
+<span class="absolute top-3 right-3 bg-terracotta text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded shadow">إرث نبطي</span>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">نحاتو وادي موسى</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.7 (29)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              مبخرة الحجر الرملي الوردي البتراوي المنحوتة يدوياً
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              منحوتة من صخور الحجر الرملي الطبيعي قرب البتراء، مستلهمة من تيجان الأعمدة النبطية العريقة. تشمل حبات اللبان النقي.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">32 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($45 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-bold">نحت يدوي</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('مبخرة الحجر الرملي البتراوي')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group bg-surface-container-lowest rounded-xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-desert-sand mb-4">
+<img alt="وعاء تقديم منحوت يدوياً من خشب الزيتون الكركي" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD39pbuDvFVOcUJS99vHBphoxKBDcAfvXvaxHBS0G-9TNkg-QWEG855VI1mJk0qknqwgY0nWcknVUgxEH6Z2amhgBoVG4e2ZqMuxRUYI4GNGkZVZTMTs8P5Xiu4P6yGgHbv7hUalWhU-5H38HMZSsa2x0Il07Gt4eIYgHZSlkoh0oFKLl_0hOSCwVtR3MdwXRP0Pvn9HjtlmWtUfzgqehElHnqFy6SWg6Dl-TSdLtNbeSwECOkjuKVwLg"/>
+<span class="absolute top-3 right-3 bg-secondary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded shadow">إصدار محدود</span>
+<button class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/90 text-deep-walnut hover:text-primary flex items-center justify-center transition-colors shadow">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-1">
+<span class="text-secondary font-bold">خراطو خشب الكرك</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>5.0 (17)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-deep-walnut mb-2 group-hover:text-primary transition-colors">
+              وعاء تقديم منحوت يدوياً من خشب الزيتون الكركي
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+              منحوت حصرياً من أغصان أشجار الزيتون المعمرة المقلمة بشكل مستدام في جنوب الأردن، ومعالج بشمع العسل الطبيعي.
+            </p>
+</div>
+<div class="pt-3">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-primary">48 د.أ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mr-1.5">($68 USD)</span>
+</div>
+<span class="font-label-sm text-label-sm text-terracotta bg-terracotta/10 px-2 py-0.5 rounded font-bold">متبقي 5 قطع</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="col-span-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" onclick="addToBagNotification('وعاء خشب الزيتون الكركي')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>أضف إلى الحقيبة</span>
+</button>
+<button class="col-span-1 bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The KAFD Artisan Empowerment Story & Social Impact -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-stone-cream relative overflow-hidden" id="kafd-story">
+<div class="max-w-[1360px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Right (in RTL): Editorial Story & Verified Metrics -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="inline-flex items-center gap-2 text-kafd-royal-navy font-label-md text-label-md mb-3 font-bold">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+<span>صندوق الملك عبد الله الثاني للتنمية (KAFD)</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut mb-6">
+            رسالة ملكية لصون الحرفية الشامية وتمكين المبدعين في الأرياف
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+            تأسست الشركة الأردنية لترويج المنتجات التراثية (جو شوب) برعاية مباشرة من صندوق الملك عبد الله الثاني للتنمية (KAFD)، لتحويل إرث الأردن الحرفي العريق إلى مصادر دخل مستدامة وكريمة. يُعاد استثمار كل دينار مباشرة في الجمعيات التعاونية القروية، ومشاغل التدريب المهني، وضمان أجور عادلة للحرفيات المستقلات.
+          </p>
+<!-- Impact Metrics Grid -->
+<div class="grid grid-cols-3 gap-4 mb-8 bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-primary leading-none">+350</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2">حرفي وحرفية مدعومين</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-secondary leading-none">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2">محافظة أردنية مشاركة</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-[2.2rem] font-bold text-tertiary leading-none">82%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2">قيادة نسائية للتعاونيات</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-3.5 px-6 rounded-lg font-bold flex items-center gap-2 shadow-sm transition-all" href="#">
+<span>اقرأ قصص الحرفيين</span>
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md py-3.5 px-6 rounded-lg font-semibold flex items-center gap-2 transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>تقرير الأثر التنموي KAFD 2024 (PDF)</span>
+</a>
+</div>
+</div>
+<!-- Left (in RTL): Tactile Narrative Box & Master Artisan Portrait -->
+<div class="lg:col-span-6 relative">
+<div class="relative bg-desert-sand p-6 sm:p-8 rounded-2xl shadow-lg">
+<div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden mb-6 bg-surface-container-high shadow-md">
+<img alt="الحرفية القديرة فاطمة الزعبي تنسج على النول الخشبي في أم قيس" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA55vt10zcm01NhInK2PkH_wVj3eiLjkMFB1JLmYJm16cWAST4LxsFauyw9oKe3wOjO0v7SdYRQKtKC3_OYSEDB9WA8iKm74RkkR52KjNidNu5v96PXREj2D4cfMnF7aOUMK30tCx256UcPVwS_r64x3-ICd7fEsdPK9gTAfhZdyiMgyXnOmzcMAqsRChEkSagoiMsb5Fr5_DfSW9aa448nSnL7-nuq77NxJy4iPCLMj-SeyRntvkZBQw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4">
+<span class="text-stone-cream font-label-sm text-label-sm font-semibold">الحرفية القديرة فاطمة الزعبي • مرتفعات إربد الشمالية</span>
+</div>
+</div>
+<!-- Artisan Quote -->
+<div class="bg-stone-cream p-6 rounded-xl relative shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[36px] absolute -top-4 -right-2 opacity-50">format_quote</span>
+<p class="font-display-lg text-[1.25rem] leading-relaxed text-deep-walnut mb-3">
+                «عندما يقتني أحدهم في لندن أو طوكيو أو عمّان قطعة من تطريزنا، فهو لا يشتري مجرد تذكار—بل يحتضن دعوات جدتي، وتاريخ قريتنا، ويساعدنا على تعليم بناتنا بكل فخر واعتزاز.»
+              </p>
+<div class="flex items-center justify-between pt-2">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">فاطمة الزعبي</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">قائدة جمعية سيدات أم قيس التعاونية (شريكة منذ 2018)</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs tracking-widest">
+                  KAFD
+                </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Corporate & VIP Diplomatic Gifting Services (B2B Engine) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-deep-walnut text-stone-cream relative overflow-hidden" id="corporate">
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Text & Spec Overview -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="inline-flex items-center gap-2 text-secondary-fixed font-label-md text-label-md mb-3 font-bold">
+<span class="material-symbols-outlined text-[18px]">military_tech</span>
+<span>هدايا البروتوكول الرسمي والشركات</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-stone-cream leading-tight mb-6">
+          صناديق كبار الشخصيات والهدايا الدبلوماسية المخصصة
+        </h2>
+<p class="font-body-lg text-body-lg text-surface-container-high/90 mb-8 leading-relaxed">
+          نحظى بثقة الوفود الملكية، والسفارات الأجنبية، والشركات الكبرى، والفنادق الفاخرة في عمّان. يصمم جو شوب أطقم هدايا بمعايير متحفية متكاملة مع شعارات نحاسية محفورة، وصناديق خشب الأرز اليدوية، وشهادات منشأ ثنائية اللغة.
+        </p>
+<!-- Feature List -->
+<div class="space-y-4 font-body-md text-body-md text-surface-container-high/80 mb-8">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>وسوم جلدية محفورة بشعار شركتكم أو الختم الدبلوماسي الخاص.</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>أسعار تنافسية للكميات (من 20 إلى +2,000 قطعة) مع مدير حسابات مخصص.</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-0.5">check_circle</span>
+<span>توصيل مباشر لأجنحة فنادق عمّان، وقاعات كبار الشخصيات في مطار الملكة علياء، أو قاعات المؤتمرات.</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+<a class="bg-secondary-fixed hover:bg-secondary text-on-secondary-fixed hover:text-stone-cream font-label-md text-label-md py-4 px-8 rounded-lg font-bold flex items-center justify-center gap-2 shadow-lg transition-all" href="https://wa.me/962791860820?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AC%D9%88%20%D8%B4%D9%88%D8%A8%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%20%D9%88%D9%83%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>اطلب عرض سعر فوري عبر واتساب</span>
+</a>
+<a class="bg-surface-container-highest/20 hover:bg-surface-container-highest/30 text-stone-cream font-label-md text-label-md py-4 px-6 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all" href="tel:0791860820">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>اتصل بخدمة العملاء: <span dir="ltr">07 9186 0820</span></span>
+</a>
+</div>
+</div>
+<!-- Left (in RTL): Interactive Quick RFQ Form -->
+<div class="lg:col-span-6 bg-surface-container-lowest text-on-surface p-8 sm:p-10 rounded-2xl shadow-2xl">
+<div class="flex items-center justify-between mb-6 pb-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">اطلب كتالوج هدايا الشركات</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">نضمن لكم الرد خلال ساعتين من قبل فريق التنسيق المختص.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[32px]">inventory_2</span>
+</div>
+<form class="space-y-4" onsubmit="handleCorporateSubmit(event)">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">اسم الشركة / المؤسسة</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="مثال: الملكية الأردنية / السفارة البريطانية" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">اسم الشخص المسؤول والمسمى الوظيفي</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="الاسم والمسمى الوظيفي" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">رقم الهاتف / واتساب</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" dir="ltr" placeholder="+962 7 XXXX XXXX" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">الكمية التقديرية</label>
+<select class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner">
+<option>20 – 50 صندوق هدايا مخصص</option>
+<option>51 – 150 طقم دبلوماسي فاخر</option>
+<option>150 – 500 صندوق لفعاليات كبرى</option>
+<option>+500 طلبات مؤتمرات كبرى</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">تاريخ التسليم المطلوب</label>
+<input class="w-full bg-surface-container-low px-4 py-2.5 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" type="date"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-bold mb-1">متطلبات التخصيص</label>
+<textarea class="w-full bg-surface-container-low px-4 py-2 rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="اذكر تفاصيل طباعة الشعار، المنتجات المفضلة (خزف، عسل، صابون)، أو تعليمات التوصيل للفندق..." rows="2"></textarea>
+</div>
+<button class="w-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3.5 px-6 rounded-lg font-bold shadow-md hover:shadow-xl transition-all" type="submit">
+            إرسال طلب كبار الشخصيات واستلام الكتالوج
+          </button>
+<div class="hidden text-center text-primary font-label-md text-label-md font-bold pt-2" id="corporateSuccessMsg">
+            ✓ تم إرسال طلبكم إلى فريق خدمة كبار الشخصيات في جو شوب. سنتواصل معكم عبر واتساب خلال وقت قصير.
+          </div>
+</form>
+</div>
+</div>
+</section>
+<!-- Visit Our Amman Boutiques (Foot Traffic & In-Person Sales Engine) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-surface" id="boutiques">
+<div class="max-w-[1360px] mx-auto">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto mb-14">
+<div class="inline-flex items-center gap-2 text-terracotta font-label-md text-label-md mb-2 font-bold">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+<span>تجربة حسية متكاملة</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">تفضلوا بزيارة معارضنا الرئيسية في عمّان</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          عيشوا تجربة عبير زيت زيتون عجلون، وتلمسوا بسط الصوف اليدوية، وشاهدوا الحرفيين أثناء عملهم. نرحب بكم يومياً بفنجان القهوة العربية بالهيل.
+        </p>
+</div>
+<!-- Two Physical Boutiques Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+<!-- Branch 1: Downtown & Citadel Atelier -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full h-64 bg-desert-sand overflow-hidden">
+<img alt="معرض جو شوب في جبل عمان والقلعة - شارع زهران" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRXRaKSwR7hNxjMBDs2Mg_rNG7HMtbpqOk1PRj8kn6QTZhzI2FwqpSZISdYxuCrYcrScGJHdcu9eNu5oL2_v7YvvgrhR10fnecKJYsQOAbjL3WN_6wyBpIQf3hMgZt9s8FAyPDUz2hzzRRdnR7isJYdHW_wm14qcyWCjwSFL_aNs9I_AEsLW1q0n3jL3NCSBM4yfS_x0OQBJKErQ47bqKrFay-J7nYY9Fs7Z5oVZMn0VGZJkbrfA4ow"/>
+<div class="absolute top-4 right-4 bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full font-bold flex items-center gap-1.5 shadow">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>مفتوح يومياً 9:00 صباحاً – 11:00 مساءً</span>
+</div>
+<div class="absolute bottom-4 left-4 bg-stone-cream/95 text-deep-walnut font-label-sm text-label-sm px-3 py-1 rounded shadow font-semibold">
+                ممر القلعة وشارع الرينبو
+              </div>
+</div>
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between gap-4 mb-3">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">فرع جبل عمان والقلعة - شارع زهران</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">بين شارع الرينبو التاريخي وجبل القلعة، جبل عمّان</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">location_on</span>
+</div>
+</div>
+<!-- Key Amenities -->
+<div class="grid grid-cols-2 gap-3 py-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">coffee</span>
+<span>قهوة عربية وتمور مجانية</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">inventory</span>
+<span>تغليف هدايا فاخر مجاني</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>عروض حية للحرفيين</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span>توصيل فوري لفنادق عمّان</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-6 sm:p-8 pt-0 flex flex-col sm:flex-row gap-3">
+<a class="flex-1 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3.5 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all text-center" href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>الاتجاهات عبر خرائط Google</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md py-3.5 px-4 rounded-lg font-semibold flex items-center justify-center gap-2 transition-colors" href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span>احجز جولة خاصة</span>
+</a>
+</div>
+</div>
+<!-- Branch 2: City Mall Experience Boutique -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full h-64 bg-desert-sand overflow-hidden">
+<img alt="فرع جو شوب في سيتي مول عمّان" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAItBOOgcmVRSK-ciVJTekmezzTOxh3YjzC9vIi99DcQUjTnqF6ujTw54zPX4k6PNmYpcdQ6uEAkQRTeVKi0Owg_yMp-X7RDFwv5S5sDeFCyYRKw__XMFb97FM8jrrwQ1NoOi7QrzhKzA1ePAWCmVV_wDneU8hBvbkLZu4cGm7FXmPNbD1EctxBCtpQNe5tPLnedT79Vq9oaXC6Fa-gdp0GA47b-NagKxrMIe6F43-8GjEypK1RnnRR7A"/>
+<div class="absolute top-4 right-4 bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full font-bold flex items-center gap-1.5 shadow">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>مفتوح يومياً 10:00 صباحاً – 11:00 مساءً</span>
+</div>
+<div class="absolute bottom-4 left-4 bg-stone-cream/95 text-deep-walnut font-label-sm text-label-sm px-3 py-1 rounded shadow font-semibold">
+                مركز التسوق غرب عمّان
+              </div>
+</div>
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between gap-4 mb-3">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-walnut">فرع سيتي مول</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">الطابق الأول، شارع الملك عبد الله الثاني، عمّان</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">store</span>
+</div>
+</div>
+<!-- Key Amenities -->
+<div class="grid grid-cols-2 gap-3 py-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_parking</span>
+<span>مواقف مجانية تحت المول</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">bolt</span>
+<span>استلام سريع خلال ساعة</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">credit_card</span>
+<span>قبول جميع البطاقات والعملات</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">flight</span>
+<span>تغليف آمن للسفر والشحن</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-6 sm:p-8 pt-0 flex flex-col sm:flex-row gap-3">
+<a class="flex-1 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md py-3.5 px-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all text-center" href="https://maps.google.com/?q=City+Mall+Amman+Jordan" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>الاتجاهات إلى سيتي مول</span>
+</a>
+<a class="bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md py-3.5 px-4 rounded-lg font-semibold flex items-center justify-center gap-2 transition-colors" href="tel:0791860820">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>اتصل بالمعرض</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Visual Amman Map Strip Container -->
+<div class="w-full h-56 rounded-2xl overflow-hidden shadow-inner relative flex items-center justify-center bg-desert-sand" data-location="Amman, Jordan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRy6FsUjqaGNCt58x1rBzhyO5vaW3hOZLE97yrdru9z5NTDXc4Rie55Ti1aFJsh_brtdR-VEuqbwyP1xSZEoy6t6sAGPHMGJ-5Zrc_cfpISdI1pB7uVjoPd9pPVSWC7gOtLhIQ4BBQ0qZkpUiA0Dd4uLyte2erL0hXgDQiQSS9z7nUy2OT50CjGW2BHxus2YRmRYhOw_zVHX_G0XJ1ocIEjtsanGsyW2yXtKTJg-7R')">
+<div class="bg-surface/90 backdrop-blur-md px-6 py-4 rounded-xl shadow-lg flex items-center gap-4 max-w-md mx-4">
+<span class="material-symbols-outlined text-terracotta text-[32px]">map</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">فروع جبل عمّان وسيتي مول</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">كلا الفرعين مجهزان بالكامل بمجموعات KAFD المعتمدة وفريق ضيافة متخصص.</p>
+</div>
+</div>
+</div><div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4"><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img alt="تراس جو شوب المطل على جبل القلعة" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg4u2kPMlVfdYb65nwqmMcH-Q61CuMiOhX7AfafG-2qdCgExEHB10dRDZT0yEG6IIDxuTide6L8pWT_LCUbWnZEYim0nKqIH9aRWpRHfQ8cYZbExVMuy8OIRv7tpww-61cS4MQBIKsPSL5aXST5fXvIm4g9oobpHgfoACGUZ9bILsGM2tG8iiOtHJPZvWZNlHxxQEAHeq5R3fB7bh3KZgawipBmP9q7mi3XTOyF5Kay6dIkAVKpJTfsw"/><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">outdoor_grill</span>تراس جبل القلعة البانورامي</span></div></div><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img alt="الميزانين الداخلي والحرف اليدوية" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPvsKwhv4Prfklus4-4KK4rM2o6yaGeO8a_5olHb_MT09g3aY9NBLYGI59-FUXo73W2yjl226Lh4obpOKyvrP3eX0mA9HbdPC74ABdGlw26p78x6Lncm5UAnIzABMmgdwhZ4tSy5syvl1ehbZ0moC28qKN4aCz48vH20Je2TuI-2gatDPiS6_EKChskEoD4tkkP9g_g2Uizu6mh_-dLI53EmbZdwkg4icfs7NRzdQDFLVjQTnmubv2Rw"/><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">storefront</span>أتيليه تراثي من طابقين</span></div></div><div class="relative h-64 rounded-xl overflow-hidden shadow-md group"><img alt="الواجهة الحجرية التاريخية لجو شوب" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC11n49R8VhpgeEIGPK-D-bDB9gp-ec6Qsvb3DmKRDNBsnRgTie_xS8o8ehYA6PBS613Cp5CrXTJKyjp5lYxe5cC6cmJuRvHX3nNlHB46tSdy2Y_Ew9zzUfalTTuthA48G47LUDTqa9GERKdIAwXpIVzciaLwhm8zr6qr4Pql4ZZK6ic_SjQRjFLAZDj6xYEtJ2VhENPF3xoWEIa63RtO1n6GaPUkwWBtCE9knl7VH7JnMuUskISmoFrQ"/><div class="absolute inset-0 bg-gradient-to-t from-deep-walnut/70 via-transparent to-transparent flex items-end p-4"><span class="text-stone-cream font-label-sm text-label-sm font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">verified</span>البوابة الحجرية التاريخية والمقهى</span></div></div></div>
+</div>
+</section>
+<!-- Customer Reviews & Social Proof Carousel Cards (4.5/5 Stars Verified) -->
+<section class="w-full py-space-xl lg:py-space-xxl px-6 lg:px-12 bg-stone-cream">
+<div class="max-w-[1360px] mx-auto">
+<div class="flex flex-col md:flex-row items-start md:items-end justify-between mb-12 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md mb-2 font-bold">
+<span class="material-symbols-outlined text-[18px]">reviews</span>
+<span>آراء ضيوفنا وزوارنا</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-walnut">مسافرون ومقتنون يشاركوننا تجربتهم</h2>
+</div>
+<a class="flex items-center gap-3 bg-surface-container-lowest hover:bg-surface-container-high transition-colors px-4 py-2 rounded-xl shadow-sm" href="https://www.google.com/maps/place/Jo+Shop/@31.9513105,35.9271543,12z/data=!4m15!1m8!3m7!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!2sJo+Shop!8m2!3d31.9513105!4d35.9271543!10e5!16s%2Fg%2F11ddxjnggd!3m5!1s0x151b5f9a3f52a3e9:0x6c1d4013bbeb73e7!8m2!3d31.9513105!4d35.9271543!16s%2Fg%2F11ddxjnggd?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank"><div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-bold text-sm">G</div><div class="flex flex-col"><span class="font-label-sm text-label-sm font-bold text-deep-walnut">تقييم 4.5 / 5.0 نجوم</span><span class="font-label-sm text-[11px] text-on-surface-variant flex items-center gap-1">أكثر من 200 تقييم موثق على خرائط Google <span class="material-symbols-outlined text-[12px]">open_in_new</span></span></div></a>
+</div>
+<!-- Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              «أبعد بكثير من مجرد متجر هدايا تقليدي. جو شوب جوهرة ثقافية أصيلة. وصلني وعاء خزف جرش وعسل عجلون البري في صناديق خشبية واقية مع بطاقة توقيع الحرفي إلى غرفتي في فندق سانت ريجيس عمّان خلال ساعتين!»
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/50 text-deep-walnut font-bold flex items-center justify-center font-label-md">
+              إم
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">إيلينا موريتي</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">مسافرة ثقافية • ميلانو، إيطاليا</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              «طلبنا 120 صندوق هدايا مطرزة لقمتنا الدبلوماسية الإقليمية. ختم KAFD الحرفي، والأختام الشمعية، والتنسيق المباشر عبر الواتساب مع فرع وسط البلد جعلت التنفيذ مثالياً للغاية.»
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary font-bold flex items-center justify-center font-label-md">
+              طك
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">طارق الكردي</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">مسؤول بروتوكول • عمّان</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              «معرفة أن 100% من العائدات تدعم الحرفيات في أرياف الأردن منحت هدايانا روحاً وقيمة لا تُقدر بثمن. وعاء خشب الزيتون ومبخرة البتراء الوردية تزينان مائدتنا في نيويورك.»
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-deep-walnut font-bold flex items-center justify-center font-label-md">
+              دف
+            </div>
+<div>
+<p class="font-headline-sm text-[1rem] font-bold text-deep-walnut leading-none">ديفيد وراشيل فانس</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">زوار من بروكلين، نيويورك</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comprehensive Value Propositions Bar -->
+<section class="w-full bg-surface-container-highest py-10 px-6 lg:px-12">
+<div class="max-w-[1360px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">room_service</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">توصيل مجاني لفنادق عمّان</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">توصيل في نفس اليوم إلى أي فندق في عمّان للطلبات التي تتجاوز 50 د.أ.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">public</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">شحن دولي موثوق</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">شحن سريع من الباب إلى الباب عبر DHL في صناديق خشبية مبطنة.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">verified_user</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">ختم الأصالة الرسمي</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تتضمن كل قطعة رقماً أرشيفياً وشهادة تعاونية الحرفيين المعتمدة.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5">volunteer_activism</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-deep-walnut">أثر مباشر على الحرفيين</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">بدعم من صندوق الملك عبد الله الثاني للتنمية (KAFD) وفق معايير الأجور العادلة.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating Mobile/Desktop Fast Conversion Assist Bar -->
+<aside class="fixed bottom-4 left-4 z-40 flex items-center gap-3">
+<!-- Quick WhatsApp Support -->
+<a class="bg-[#25D366] hover:bg-[#1ebd5a] text-white font-label-md text-label-md py-3 px-5 rounded-full shadow-2xl flex items-center gap-2 transition-all font-bold group" href="https://wa.me/962791860820" rel="noopener noreferrer" target="_blank" title="تواصل معنا عبر واتساب">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>تواصل معنا عبر واتساب</span>
+</a>
+<!-- Click to Call -->
+<a class="w-12 h-12 rounded-full bg-deep-walnut text-stone-cream shadow-2xl flex items-center justify-center hover:bg-primary transition-colors" href="tel:0791860820" title="اتصل بنا مباشرة: 07 9186 0820">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+</aside>
+<!-- Interactive Bag Toast Notification (JS Triggered) -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-deep-walnut text-stone-cream px-6 py-3 rounded-xl shadow-2xl flex items-center gap-3 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4" id="bagToast">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium" id="toastText">تمت إضافة القطعة إلى حقيبتك التراثية</span>
+</div>
+<script>
+    function addToBagNotification(itemName) {
+      const toast = document.getElementById('bagToast');
+      const text = document.getElementById('toastText');
+      if (toast && text) {
+        text.innerText = 'تمت إضافة "' + itemName + '" إلى حقيبتك التراثية';
+        toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        }, 3000);
+      }
+    }
+
+    function handleCorporateSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('corporateSuccessMsg');
+      if (msg) {
+        msg.classList.remove('hidden');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-stone-cream text-on-surface shadow-[0_-2px_10px_rgba(44,34,30,0.03)] mt-space-xxl"><div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-12"><div class="lg:col-span-4"><div class="flex items-center gap-3 mb-4"><img alt="شعار جو شوب للتراث" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zwPJcCgY2LZ8XlSDmNk9qO5R8rFM_fqy3oo81RZLc9FA3CQejWxr8kexJ6l5ZuEqF_wFiU9h9OEPY8afh8EHub81f-5d8n2wrwl8yva5JPXxkYIcbrnOtXb749rlC43ri6wc2i6r8IOeCrhRWhDy9GwVXSVUjp0h7ysEz7KNjeeAOWIH_2dcDqf8S_sLRNwmk98kXgvyU3OHTMr4TbmZ4QWbKgQCClq4xhn7fRxE"/><span class="font-headline-sm text-headline-sm text-primary">جو شوب للتراث (Jo Shop)</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6">مبادرة اجتماعية واقتصادية رسمية تحت الرعاية الملكية لصندوق الملك عبد الله الثاني للتنمية (KAFD). مكرّسة لتمكين الحرفيات المحليات، وصانعي الخزف، والنساجين التقليديين في جميع أنحاء المملكة الأردنية الهاشمية.</p><div class="inline-flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-lg"><span class="material-symbols-outlined text-secondary text-[20px]">star</span><div class="flex flex-col"><span class="font-label-sm text-label-sm font-bold text-on-surface">تقييم 4.5 / 5.0</span><span class="font-label-sm text-[11px] text-on-surface-variant">تقييمات موثقة على خرائط Google</span></div></div></div><div class="lg:col-span-3"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">معارضنا الرئيسية</h4><div class="space-y-4 font-body-sm text-body-sm text-on-surface-variant"><div><p class="font-semibold text-on-surface">فرع جبل عمان والقلعة - شارع زهران</p><p>ممر شارع الرينبو، جبل عمّان</p><p class="text-label-sm text-secondary font-medium mt-0.5">يومياً: 9:00 صباحاً – 11:00 مساءً</p></div><div><p class="font-semibold text-on-surface">فرع سيتي مول</p><p>الطابق الأول، شارع الملك عبد الله الثاني، عمّان</p><p class="text-label-sm text-secondary font-medium mt-0.5">يومياً: 10:00 صباحاً – 11:00 مساءً</p></div><div class="pt-1 space-y-1.5"><p class="text-primary font-medium flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">call</span>خدمة العملاء: <a class="hover:underline" dir="ltr" href="tel:0791860820">07 9186 0820</a></p><p class="text-primary font-medium flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">chat</span><a class="hover:underline" href="https://wa.me/962791860820" rel="noopener noreferrer" target="_blank">تواصل معنا عبر واتساب</a></p></div></div></div><div class="lg:col-span-2"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">حرف منتقاة</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">فسيفساء مادبا</a></li><li><a class="hover:text-primary transition-colors" href="#">فخار وخزف السلط</a></li><li><a class="hover:text-primary transition-colors" href="#">بسط الكليم البدوية</a></li><li><a class="hover:text-primary transition-colors" href="#">زيت زيتون عجلون</a></li><li><a class="hover:text-primary transition-colors" href="#">أملاح البحر الميت الطبيعية</a></li><li><a class="hover:text-primary transition-colors" href="#kafd-story">تقرير أثر KAFD</a></li></ul></div><div class="lg:col-span-3"><h4 class="font-headline-sm text-headline-sm text-deep-walnut mb-4">الشحن العالمي والقصص التراثية</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-4">اشترك للحصول على نشرات الحرفيين، وإصدارات التراث الحصرية، ومزايا الشحن الدولي عبر DHL.</p><form class="flex flex-col gap-2.5"><input class="bg-surface-container-lowest text-on-surface px-3 py-2 rounded-lg text-body-sm font-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="بريدك الإلكتروني الرسمي" type="email"/><button class="bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-4 rounded-lg hover:bg-primary transition-colors text-center font-bold" type="button">انضم إلى دائرة التراث</button></form></div></div><div class="pt-8 mt-6 flex flex-col md:flex-row items-center justify-between text-on-surface-variant font-label-sm text-label-sm gap-4"><p>© 2025 الشركة الأردنية لترويج المنتجات التراثية (جو شوب). بدعم من صندوق الملك عبد الله الثاني للتنمية (KAFD).</p><div class="flex items-center gap-6"><a class="hover:text-on-surface transition-colors" href="#">التجارة العادلة</a><a class="hover:text-on-surface transition-colors" href="#">إعادة الاستثمار الأخلاقي</a><a class="hover:text-on-surface transition-colors" href="#">شروط وأحكام التراث</a></div></div></div></footer>
+</body></html>
